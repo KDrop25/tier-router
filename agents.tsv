@@ -1,0 +1,8 @@
+scout	fast
+runner	fast
+quickfix	fast
+builder	mid
+planner	strong
+debugger	strong
+verifier	strong
+architect	top
